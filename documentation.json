@@ -11,26 +11,26 @@
   "navigation": {
     "tabs": [
       {
-        "tab": "Documentation",
+        "tab": "SmartCuts",
         "icon": "book",
         "groups": [
           {
-            "group": "Start Here",
+            "group": "myStartup Dashboards",
             "icon": "rocket",
             "pages": [
               {
-                "title": "Introduction",
-                "path": "introduction",
+                "title": "myOAT Dashboard",
+                "path": "OneADB-Today",
                 "icon": "home"
               },
               {
-                "title": "Quickstart",
-                "path": "quickstart",
+                "title": "myADB Avenue",
+                "path": "ADB-Avenue",
                 "icon": "zap"
               },
               {
-                "title": "Components",
-                "path": "components",
+                "title": "SlavePoints",
+                "path": "slavepoints",
                 "icon": "code"
               }
             ]
