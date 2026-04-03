@@ -179,5 +179,10 @@
       "grok",
       "mcp"
     ]
-  }
+  },
+  "scripts": [
+    {
+      "src": "scripts/ChatNode AI.js"
+    }
+  ]
 }

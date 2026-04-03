@@ -1,0 +1,3 @@
+<script>
+!(function(){if(window.chatnode && window.chatnode('getState') === 'initialized')return;window.chatnode=(...args)=>{if(!window.chatnode.q)window.chatnode.q=[];window.chatnode.q.push(args);};window.chatnode=new Proxy(window.chatnode,{get(target,prop){if(prop==='q')return target.q;return(...args)=>target(prop,...args);},});function onLoad(){const script=document.createElement('script');script.src='https://embed.chatnode.ai/b70d11f6-b2f6-4d1a-b869-5b996003a8b1/popup.js';document.body.appendChild(script);}if(document.readyState==='complete'){onLoad();}else{window.addEventListener('load',onLoad);}})();
+</script>
