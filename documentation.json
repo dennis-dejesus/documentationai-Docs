@@ -162,5 +162,15 @@
     ]
   },
   "title": "Subdued Savant",
-  "template": "classic"
+  "template": "classic",
+  "ai": {
+    "page-actions": [
+      "view",
+      "claude",
+      "chatgpt",
+      "perplexity",
+      "grok",
+      "mcp"
+    ]
+  }
 }
