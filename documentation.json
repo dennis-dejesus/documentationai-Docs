@@ -22,8 +22,7 @@
                 "title": "myOAT Dashboard",
                 "path": "OneADB-Today",
                 "icon": "home",
-                "ask-feedback": false,
-                "content-width": "wide"
+                "ask-feedback": false
               },
               {
                 "title": "myADB Avenue",
