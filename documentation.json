@@ -47,8 +47,7 @@
               {
                 "title": "OAT Newsletter Weekdays",
                 "path": "oat-newsletter-weekdays",
-                "icon": "align-end-horizontal-icon",
-                "show-sidebar": false
+                "icon": "align-end-horizontal-icon"
               },
               {
                 "title": "Images",
