@@ -46,7 +46,9 @@
             "pages": [
               {
                 "title": "OAT Newsletter Weekdays",
-                "path": "oat-newsletter-weekdays"
+                "path": "oat-newsletter-weekdays",
+                "ask-feedback": false,
+                "content-width": "wide"
               },
               {
                 "title": "OAT Newsletter Weekends",
