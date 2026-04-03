@@ -27,17 +27,20 @@
               {
                 "title": "myADB Avenue",
                 "path": "ADB-Avenue",
-                "icon": "zap"
+                "icon": "zap",
+                "ask-feedback": false
               },
               {
                 "title": "SharePains",
                 "path": "sharepains",
-                "icon": "message-square-share"
+                "icon": "message-square-share",
+                "ask-feedback": false
               },
               {
                 "title": "SlavePoints",
                 "path": "slavepoints",
-                "icon": "code"
+                "icon": "code",
+                "ask-feedback": false
               }
             ]
           },
