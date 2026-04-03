@@ -21,7 +21,9 @@
               {
                 "title": "myOAT Dashboard",
                 "path": "OneADB-Today",
-                "icon": "home"
+                "icon": "home",
+                "ask-feedback": false,
+                "content-width": "wide"
               },
               {
                 "title": "myADB Avenue",
@@ -52,7 +54,9 @@
               },
               {
                 "title": "OAT Newsletter Weekends",
-                "path": "oat-newsletter-weekends"
+                "path": "oat-newsletter-weekends",
+                "ask-feedback": false,
+                "content-width": "wide"
               },
               {
                 "title": "Images",
