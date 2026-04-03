@@ -46,23 +46,23 @@
             "pages": [
               {
                 "title": "OAT Newsletter Weekdays",
-                "path": "oat-newsletter-weekdays",
-                "icon": "align-end-horizontal-icon"
+                "path": "oat-newsletter-weekdays"
+              },
+              {
+                "title": "OAT Newsletter Weekends",
+                "path": "oat-newsletter-weekends"
               },
               {
                 "title": "Images",
-                "path": "components/images",
-                "icon": "image"
+                "path": "components/images"
               },
               {
                 "title": "Cards",
-                "path": "components/cards",
-                "icon": "square"
+                "path": "components/cards"
               },
               {
                 "title": "Code",
-                "path": "components/code",
-                "icon": "code"
+                "path": "components/code"
               },
               {
                 "title": "Callouts",
