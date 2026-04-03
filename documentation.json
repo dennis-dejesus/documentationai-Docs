@@ -29,6 +29,11 @@
                 "icon": "zap"
               },
               {
+                "title": "SharePains",
+                "path": "sharepains",
+                "icon": "message-square-share"
+              },
+              {
                 "title": "SlavePoints",
                 "path": "slavepoints",
                 "icon": "code"
@@ -74,7 +79,7 @@
         ]
       },
       {
-        "tab": "API Reference",
+        "tab": "myPKM",
         "icon": "code",
         "groups": [
           {
