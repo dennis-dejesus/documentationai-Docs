@@ -72,13 +72,11 @@
               },
               {
                 "title": "Callouts",
-                "path": "components/callouts",
-                "icon": "message-square"
+                "path": "components/callouts"
               },
               {
                 "title": "Steps",
-                "path": "components/steps",
-                "icon": "list-ordered"
+                "path": "components/steps"
               },
               {
                 "title": "Tabs",
