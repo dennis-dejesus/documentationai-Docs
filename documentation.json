@@ -169,12 +169,7 @@
   "template": "classic",
   "ai": {
     "page-actions": [
-      "view",
-      "claude",
-      "chatgpt",
-      "perplexity",
-      "grok",
-      "mcp"
+      "view"
     ]
   },
   "scripts": [
